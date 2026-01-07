@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: task-tracker-pod
+  labels:
+    app: task-tracker
+spec:
+  containers:
+    - name: task-tracker-container
+      image: ranjithavolekar/task-tracker-app:v1
+      ports:
+        - containerPort: 8080 
